@@ -27,11 +27,8 @@ public class Ball : MonoBehaviour
         Launch();
     }
     private void OnCollisionEnter2D(Collision2D collision){
-        // Tag your top/bottom walls as "Wall" in the Inspector
         if (collision.gameObject.CompareTag("Wall"))
         {
-            // This ensures the ball maintains its speed 
-            // and doesn't get stuck on the wall
             rb.velocity = rb.velocity.normalized * speed;
         }
     }
